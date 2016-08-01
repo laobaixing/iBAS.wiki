@@ -1,8 +1,8 @@
-Before use this program, 
-For Linux and mac OS system, Users need to:
-1) Install python and its packages through Anaconda at https://www.continuum.io/downloads
-2) Install rpy2
-3) Install several R packages from CRAN: survival, heatmap3
+Before use this program,   
+For Linux and mac OS system, Users need to:  
+1) Install python and its packages through Anaconda at https://www.continuum.io/downloads  
+2) Install rpy2  
+3) Install several R packages from CRAN: survival, heatmap3  
 
 For windows system, users need to:
 1) Install python and its packages through Anaconda at https://www.continuum.io/downloads
