@@ -24,7 +24,7 @@
 8.  Consensus clustering
 9.  NMF
 10. Gaussian graphical model
-11. PEER for eQTL
+11. ComBat
 12. GATK
 13. Bayesian predictive model
 
