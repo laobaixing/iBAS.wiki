@@ -7,7 +7,7 @@
 5.  Heatmap  
 6.  Multiple t-test with FDR adjustment
 7.  Multiple cox analysis with FDR adjustment
-8.  Histogram
+8.  [Histogram](https://github.com/laobaixing/iBAS/wiki/Histogram)
 9.  Scatter plot
 10. Summary of the data  
 
