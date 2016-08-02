@@ -4,7 +4,7 @@
 2.  Correlation   
 3.  Cox survival analysis  
 4.  [Coxnet](https://github.com/laobaixing/iBAS/wiki/Coxnet): conduct cox analysis on high dimensional data as lasso or elastic net  
-5.  Heatmap  
+5.  [Heatmap](https://github.com/laobaixing/iBAS/wiki/Heatmap)  
 6.  Multiple t-test with FDR adjustment
 7.  Multiple cox analysis with FDR adjustment
 8.  [Histogram](https://github.com/laobaixing/iBAS/wiki/Histogram)
