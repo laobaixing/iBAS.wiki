@@ -1,0 +1,1 @@
+Users can get and save a histogram of the data through several simple steps. 
