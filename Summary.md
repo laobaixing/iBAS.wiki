@@ -1,0 +1,28 @@
+### Now, iBAS can conduct following analysis:
+
+1.  T-test  
+2.  Correlation   
+3.  Cox survival analysis  
+4.  Coxnet: conduct cox analysis on high dimensional data as lasso or elastic net  
+5.  Heatmap  
+6.  Multiple t-test with FDR adjustment
+7.  Multiple cox analysis with FDR adjustment
+8.  Histogram
+9.  Scatter plot
+10. Summary of the data  
+
+### In the future, we will add:
+1.  Fisher-test
+2.  ANOVA
+3.  Logistic regression
+4.  Linear regression
+5.  Kaplan Meier curve
+6.  SVM
+7.  Lasso and Elastic net
+8.  Consensus clustering
+9.  NMF
+10. Gaussian graphical model
+
+
+
+
