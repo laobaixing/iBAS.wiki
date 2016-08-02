@@ -1,4 +1,4 @@
-[How to install iBAS](https://github.com/laobaixing/iBAS/wiki/Install)
+### [How to install iBAS](https://github.com/laobaixing/iBAS/wiki/Install)
 
 ### Now, iBAS can conduct following analysis:
 
