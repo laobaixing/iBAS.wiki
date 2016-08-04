@@ -21,12 +21,13 @@
 5.  Kaplan Meier curve
 6.  SVM
 7.  Lasso and Elastic net
-8.  Consensus clustering
-9.  NMF
-10. Gaussian graphical model
-11. ComBat
-12. GATK
-13. Bayesian predictive model
+8.  Automatic Relevance Determination - ARD
+9.  Consensus clustering
+10.  NMF
+11. Gaussian graphical model
+12. ComBat
+13. GATK
+14. Bayesian predictive model
 
 
 
