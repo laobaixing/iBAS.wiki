@@ -11,7 +11,8 @@
 7.  [Multiple cox analysis with FDR adjustment](https://github.com/laobaixing/iBAS/wiki/Multiple-Cox-analysis)
 8.  [Histogram](https://github.com/laobaixing/iBAS/wiki/Histogram)
 9.  Scatter plot
-10. Summary of the data  
+10. Summary of the data 
+11. Feature selection with Lasso 
 
 ### In the future, we will add:
 1.  Fisher-test
@@ -20,7 +21,7 @@
 4.  Linear regression
 5.  Kaplan Meier curve
 6.  SVM
-7.  Lasso and Elastic net
+7.  Elastic net
 8.  Automatic Relevance Determination - ARD
 9.  Consensus clustering
 10.  NMF
