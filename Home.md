@@ -13,7 +13,7 @@
 9.  Scatter plot
 10. Summary of the data 
 11. Feature selection with Lasso 
-12. [https://github.com/laobaixing/iBAS/wiki/Bayesian-predictive-model](Bayesian predictive model)
+12. [Bayesian predictive model](https://github.com/laobaixing/iBAS/wiki/Bayesian-predictive-model)
 
 ### In the future, we will add:
 1.  Fisher-test
