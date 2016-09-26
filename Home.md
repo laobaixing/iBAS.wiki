@@ -13,6 +13,7 @@
 9.  Scatter plot
 10. Summary of the data 
 11. Feature selection with Lasso 
+12. Bayesian predictive model
 
 ### In the future, we will add:
 1.  Fisher-test
@@ -27,7 +28,6 @@
 10. Gaussian graphical model
 11. ComBat
 12. GATK
-13. Bayesian predictive model
 
 
 
