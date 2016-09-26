@@ -1,7 +1,7 @@
-Bayesian Predict Model learn the randomize the clinical data and predict the right treatment. 
+Bayesian Predict Model learn the randomize the clinical data and predict the right treatment.   
 1. Input the data
 ![Select the method](https://github.com/laobaixing/iBAS/blob/master/wiki_image/BayesPred.png)
-2. The algorithm then train the data and predict the treatment. 
+2. The algorithm then train the data and predict the treatment.   
 3. Output the result
 ![Output result](https://github.com/laobaixing/iBAS/blob/master/wiki_image/BayesPred2.png)
 
